@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Test Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./css/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <!-- Custom Tailwind Config for Scrollbar Hide -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {}
+      }
+    }
+  </script>
+
+</head>
+
+<body class="bg-black text-white">
+
+  <div class="flex justify-end mx-12 ">
+    <!-- First box - Sidebar -->
+    <div class="First w-[20%]  h-screen flex flex-col flex-shrink-0  overflow-hidden sticky top-0">
+
+      <!-- Fixed: Moved logo inside the sidebar navigation for proper alignment -->
+      <div class="sidebar h-[650px] flex flex-col justify-between py-4">
+        <ul class="flex flex-col text-xl space-y-3 w-full font-bold overflow-hidden">
+          <!-- Fixed: Changed width from w-[1%] to w-full -->
+
+          <!-- Fixed: Logo moved above Home icon as requested -->
+          <li class="flex justify-start items-center gap-3 py-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="30" height="30"
+              class="ml-2">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+              </path>
+            </svg>
+          </li>
+
+          <!-- Fixed: Added proper hover effects and padding to all menu items -->
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">home</span>Home
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">search</span>Explore
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">notifications</span>Notifications
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">mail</span>Messages
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">travel_explore</span>Grok
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">groups</span>Communities
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">workspace_premium</span>Premium
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">person</span> Profile
+          </li>
+
+          <li
+            class="flex justify-start items-center gap-3 hover:bg-gray-800 hover:rounded-full px-3 py-2 cursor-pointer transition-colors">
+            <span class="material-symbols-outlined">more_horiz</span>More
+          </li>
+
+        </ul>
+        <div class="button">
+          <button class="bg-white text-black px-6 py-4 w-[260px] rounded-full text-xl font-bold">Post</button>
+        </div>
+
+      </div>
+      <!-- profile section -->
+      <div class="flex items-center justify-between p-4 hover:bg-gray-800 rounded-full cursor-pointer mb-0 ">
+        <!-- Left: Avatar + Name -->
+        <div class="flex items-center space-x-3">
+          <!-- Avatar -->
+          <div class="w-10 h-10 rounded-full bg-blue-700 flex items-center justify-center text-white font-bold text-lg">
+            A
+          </div>
+
+          <!-- Name + Handle -->
+          <div class="flex flex-col">
+            <span class="text-white text-sm font-semibold">ArjunArjun</span>
+            <span class="text-gray-400 text-sm">@Arjun859578</span>
+          </div>
+        </div>
+
+        <!-- Right: Three Dots -->
+        <svg class="w-5 h-5 text-gray-400 hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M6 10a2 2 0 114 0 2 2 0 01-4 0zm4 0a2 2 0 114 0 2 2 0 01-4 0zm4 0a2 2 0 114 0 2 2 0 01-4 0z" />
+        </svg>
+      </div>
+
+    </div>
+
+    <!-- Second box - Main Content -->
+
+    <div class="Second w-1/2 border border-gray-600">
+      <div class="display flex sticky top-0 bg-black z-10 ">
+        <button
+          class="p-2 py-4 text-center w-1/2  font-bold hover:bg-gray-700 cursor-pointer border-y border-gray-600 relative after:absolute after:bottom-0 after:left-[138px] after:w-[20%] after:h-[3px] after:bg-blue-500">
+          For you
+        </button>
+        <button class="p-2 py-2 text-center font-bold w-1/2 hover:bg-gray-700
+        cursor-pointer border-y border-gray-600 ">
+          Following
+        </button>
+      </div>
+
+      <!-- whats happning -->
+      <!-- Font Awesome CDN (add in <head>) -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+      <!-- Tweet Box -->
+      <div class="bg-black text-white p-2 w-full max-w-3xl mx-auto border-t border-gray-600">
+        <div class="flex space-x-3">
+          <div
+            class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">
+            A
+          </div>
+
+          <div class="flex flex-col  w-full">
+            <textarea class="bg-transparent resize-none w-full h-[45px] text-xl placeholder-gray-400 focus:outline-none"
+              rows="3" placeholder="What's happening?"></textarea>
+
+            <div class="flex text-blue-600 border-b border-gray-600 items-center">
+              <span class="material-symbols-outlined">
+                globe_asia
+              </span>
+              <span>everyone can reply</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="flex items-center justify-between mt-4">
+          <!-- Icons Section -->
+          <div class="flex space-x-4 text-blue-400 text-lg items-center ml-12">
+            <button title="Media"><i class="fa-regular fa-image"></i></button>
+            <button title="GIF"><i class="fa-solid fa-film"></i></button>
+            <button title="Poll"><i class="fa-solid fa-square-poll-horizontal"></i></button>
+            <button title="Emoji"><i class="fa-regular fa-face-smile"></i></button>
+            <button title="Schedule"><i class="fa-regular fa-calendar"></i></button>
+            <button title="Location"><i class="fa-solid fa-location-dot"></i></button>
+          </div>
+
+          <!-- Post Button -->
+          <button class="bg-[#9fa1a2] hover:bg-[#1a8cd8] text-black text-sm font-semibold px-5 py-2 rounded-full">
+            Post
+          </button>
+        </div>
+      </div>
+      <!-- show more button -->
+      <div
+        class="hover:bg-gray-800  text-blue-400 p-3 rounded cursor-pointer transition-colors w-full max-w-3xl mx-auto border-y border-gray-600 mt-0 text-center">
+        <p>Show 120 posts</p>
+      </div>
+
+      <div class="posts border-y border-gray-600">
+        <div class="post">
+          <div class="flex">
+            <div class="images m-4">
+              <img class="w-12 rounded-full" src="images/image.1.jpg" alt="My Image">
+            </div>
+            <div class="content my-2">
+              <span class="font-bold hover:underline cursor-pointer text-white"> Bhagavad Gita 🪷 </span>
+              <span class="text-gray-400 font-normal">@GitaQuotes . 2h
+              </span>
+              <div>Name the place ?</div>
+              <div class="postimg m-4 ml-0 ">
+                <img class="rounded-lg" src="images/image.2.jpg" alt="">
+              </div>
+              <!-- icons -->
+              <div class="icons justify-between flex text-gray-600 mx-3">
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <i class="fa-regular fa-comment"></i> 12k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-green-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    repeat
+                  </span>13k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-pink-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    favorite
+                  </span>14k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bar_chart
+                  </span>12
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bookmark
+                  </span>12
+                </div>
+
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="posts border-y border-gray-600">
+        <div class="post">
+          <div class="flex">
+            <div class="images m-4">
+              <img class="w-12 rounded-full" src="images/image.1.jpg" alt="My Image">
+            </div>
+            <div class="content my-2">
+              <span class="font-bold hover:underline cursor-pointer text-white">
+                Dear God </span>
+              <span class="text-gray-400 font-normal">@TheRich_Gospel . 19h
+              </span>
+              <div>This is you before December ends. Just type amen</div>
+              <div class="postimg m-4 ml-0 ">
+                <img class="rounded-lg" src="images/image.3.jpg" alt="">
+              </div>
+              <!-- icons -->
+              <div class="icons justify-between flex text-gray-600 mx-3">
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <i class="fa-regular fa-comment"></i> 12k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-green-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    repeat
+                  </span>13k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-pink-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    favorite
+                  </span>14k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bar_chart
+                  </span>12
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bookmark
+                  </span>12
+                </div>
+
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+       <div class="posts border-y border-gray-600">
+        <div class="post">
+          <div class="flex">
+            <div class="images m-4">
+              <img class="w-12 rounded-full" src="images/image.1.jpg" alt="My Image">
+            </div>
+            <div class="content my-2">
+              <span class="font-bold hover:underline cursor-pointer text-white"> Bhagavad Gita 🪷 </span>
+              <span class="text-gray-400 font-normal">@GitaQuotes . 2h
+              </span>
+              <div>Name the place ?</div>
+              <div class="postimg m-4 ml-0 ">
+                <img class="rounded-lg" src="images/shanker.jpeg" alt="">
+              </div>
+              <!-- icons -->
+              <div class="icons justify-between flex text-gray-600 mx-3">
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <i class="fa-regular fa-comment"></i> 12k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-green-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    repeat
+                  </span>13k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-pink-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    favorite
+                  </span>14k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bar_chart
+                  </span>12
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bookmark
+                  </span>12
+                </div>
+
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+       <div class="posts border-y border-gray-600">
+        <div class="post">
+          <div class="flex">
+            <div class="images m-4">
+              <img class="w-12 rounded-full" src="images/image.1.jpg" alt="My Image">
+            </div>
+            <div class="content my-2">
+              <span class="font-bold hover:underline cursor-pointer text-white"> Bhagavad Gita 🪷 </span>
+              <span class="text-gray-400 font-normal">@GitaQuotes . 2h
+              </span>
+              <div>Name the place ?</div>
+              <div class="postimg m-4 ml-0 ">
+                <img class="rounded-lg" src="images/ravi.jpeg" alt="">
+              </div>
+              <!-- icons -->
+              <div class="icons justify-between flex text-gray-600 mx-3">
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <i class="fa-regular fa-comment"></i> 12k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-green-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    repeat
+                  </span>13k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-pink-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    favorite
+                  </span>14k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bar_chart
+                  </span>12
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bookmark
+                  </span>12
+                </div>
+
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="posts border-y border-gray-600">
+        <div class="post">
+          <div class="flex">
+            <div class="images m-4">
+              <img class="w-12 rounded-full" src="images/shanker.jpeg" alt="My Image">
+            </div>
+            <div class="content my-2">
+              <span class="font-bold hover:underline cursor-pointer text-white"> Bhagavad Gita 🪷 </span>
+              <span class="text-gray-400 font-normal">@GitaQuotes . 2h
+              </span>
+              <div>Name the place ?</div>
+              <div class="postimg m-4 ml-0 ">
+                <img class="rounded-lg" src="images/image.3.jpg" alt="">
+              </div>
+              <div class="icons justify-between flex text-gray-600 mx-3">
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <i class="fa-regular fa-comment"></i> 12k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-green-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    repeat
+                  </span>13k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-pink-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    favorite
+                  </span>14k
+                </div>
+
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bar_chart
+                  </span>12
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:bg-gray-900 hover:text-blue-500 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bookmark
+                  </span>12
+                </div>
+
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Third box - Right Sidebar -->
+    <div class="third w-[25%] sticky top-0">
+      <!-- Right sidebar content -->
+      <div class="Search p-4 sticky top-0 bg-black z-10">
+        <input type="text" placeholder="Search"
+          class="w-full p-2 rounded-full border border-gray-600 bg-black text-white mb-4 focus:border-gray-700 focus:outline-none">
+      </div>
+
+      <!-- Subscribe to Premium -->
+      <div class="Whats bg-black rounded-xl text-white border border-gray-600 p-4 mb-4 mx-4 ">
+        <h2 class="text-xl font-bold mb-4">Subscribe to Premium</h2>
+        <p>Subscribe to unlock new features and if eligible, receive a share of revenue....</p>
+        <button class="bg-[#1d9bf0] text-white rounded-full px-6 py-2 font-bold hover:bg-[#1a8cd8] transition-all">
+          Subscribe
+        </button>
+      </div>
+
+
+      <!-- Today’s News start-->
+      <div class="News bg-black rounded-xl text-white border border-gray-600 p-4 mb-4 mx-4">
+        <h2 class="text-xl font-bold mb-4">
+          Today's News
+        </h2>
+
+        <!-- News Item -->
+        <div class="hover:bg-gray-800 p-2 rounded cursor-pointer transition-colors ">
+          <h4 class="text-sm font-semibold mb-1">Trump Unveils 20-Point Plan to End Israel-Hamas War in Gaza</h4>
+
+          <!-- Time with Profile Images -->
+          <div class="flex items-center gap-2">
+            <div class="flex -space-x-2">
+              <img src="images/profile.1.jpg" alt="profile" class="w-6 h-6 rounded-full border-2 border-black">
+              <img src="images/profile.1.jpg" alt="profile" class="w-6 h-6 rounded-full border-2 border-black">
+            </div>
+            <p class="text-xs text-gray-400">15 hours ago · News · 314.5K posts</p>
+          </div>
+        </div>
+
+        <!-- News Item -->
+        <div class="hover:bg-gray-800 p-2 rounded cursor-pointer transition-colors">
+          <h4 class="text-sm font-semibold mb-1">India Clinches Ninth Asia Cup Title but Rejects Trophy from Mohsin
+            Naqvi </h4>
+
+          <!-- Time with Profile Images -->
+          <div class="flex items-center gap-2">
+            <div class="flex -space-x-2">
+              <img src="images/profile.1.jpg" alt="profile" class="w-6 h-6 rounded-full border-2 border-black">
+              <img src="images/profile.2.jpg" alt="profile" class="w-6 h-6 rounded-full border-2 border-black">
+            </div>
+            <p class="text-xs text-gray-400">6 hours ago · Sports · 14.8K posts</p>
+          </div>
+        </div> <!-- News Item -->
+        <div class="hover:bg-gray-800 p-2 rounded cursor-pointer transition-colors">
+          <h4 class="text-sm font-semibold mb-1">Stampede at Joseph Vijay's Karur Rally Kills 41, Sparks Inquiry</h4>
+
+          <!-- Time with Profile Images -->
+          <div class="flex items-center gap-2">
+            <div class="flex -space-x-2">
+              <img src="images/profile.1.jpg" alt="profile" class="w-6 h-6 rounded-full border-2 border-black">
+              <img src="images/profile.2.jpg" alt="profile" class="w-6 h-6 rounded-full border-2 border-black">
+            </div>
+            <p class="text-xs text-gray-400">
+              1 day ago · News · 203.5K posts</p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- What's happening end start -->
+      <div class="Whats bg-black border border-gray-600 rounded-xl text-white p-4 mb-4 mx-4">
+        <h2 class="text-xl font-bold mb-4">What's happening</h2>
+
+        <!-- Featured Item with Image -->
+        <div class="flex gap-3 mb-4 hover:bg-gray-800 p-2 rounded cursor-pointer transition-colors">
+          <img src="images/feature.1.webp" alt="event" class="w-20 h-20 rounded-xl">
+          <div>
+            <h3 class="font-bold">WebexOne 2025</h3>
+            <p class="text-sm text-blue-400">LIVE</p>
+          </div>
+        </div>
+
+        <!-- Trending Item 1 -->
+        <div class="hover:bg-gray-800 p-3 rounded cursor-pointer transition-colors mb-2">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-xs text-gray-400 mb-1">Politics · Trending</p>
+              <h4 class="font-bold">Pawan Singh</h4>
+              <p class="text-xs text-gray-400">3,487 posts</p>
+            </div>
+            <button class="text-gray-400 hover:text-blue-400">•••</button>
+          </div>
+        </div>
+
+        <!-- Trending Item 2 -->
+        <div class="hover:bg-gray-800 p-3 rounded cursor-pointer transition-colors mb-2">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-xs text-gray-400 mb-1">Trending in India</p>
+              <h4 class="font-bold">AAPKA APNA MRIDUL</h4>
+              <p class="text-xs text-gray-400">7,938 posts</p>
+            </div>
+            <button class="text-gray-400 hover:text-blue-400">•••</button>
+          </div>
+        </div>
+
+        <!-- Trending Item 3 -->
+        <div class="hover:bg-gray-800 p-3 rounded cursor-pointer transition-colors mb-2">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-xs text-gray-400 mb-1">Trending in India</p>
+              <h4 class="font-bold">#AadhavArjuna</h4>
+              <p class="text-xs text-gray-400">4,981 posts</p>
+            </div>
+            <button class="text-gray-400 hover:text-blue-400">•••</button>
+          </div>
+        </div>
+
+        <!-- Trending Item 4 -->
+        <div class="hover:bg-gray-800 p-3 rounded cursor-pointer transition-colors mb-2">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-xs text-gray-400 mb-1">Sports · Trending</p>
+              <h4 class="font-bold">Kapil</h4>
+              <p class="text-xs text-gray-400">1,916 posts</p>
+            </div>
+            <button class="text-gray-400 hover:text-blue-400">•••</button>
+          </div>
+        </div>
+
+        <!-- Show More Button -->
+        <div class="hover:bg-gray-800 p-3 rounded cursor-pointer transition-colors">
+          <p class="text-blue-400">Show more</p>
+        </div>
+      </div>
+
+
+      <!-- Who to Follow Section -->
+      <div class="Follow bg-black border border-gray-600 rounded-xl text-white p-4 mb-4 mx-4">
+        <h2 class="text-xl font-bold mb-4">Who to follow</h2>
+
+        <!-- User 1 -->
+        <div class="flex items-center justify-between mb-4 hover:bg-gray-800 p-2 rounded transition-colors">
+          <div class="flex items-center gap-3">
+            <img src="images/follow.1.jpg" alt="profile" class="w-12 h-12 rounded-full">
+            <div>
+              <div class="flex items-center gap-1">
+                <h4 class="font-bold">Cristiano Ronaldo</h4>
+                <svg class="w-4 h-4 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z" />
+                </svg>
+              </div>
+              <p class="text-sm text-gray-400">@Cristiano</p>
+            </div>
+          </div>
+          <button class="bg-white text-black rounded-full px-4 py-1.5 font-bold hover:bg-gray-200 transition-colors">
+            Follow
+          </button>
+        </div>
+
+        <!-- User 2 -->
+        <div class="flex items-center justify-between mb-4 hover:bg-gray-800 p-2 rounded transition-colors">
+          <div class="flex items-center gap-3">
+            <img src="images/follow.2.jpg" alt="profile" class="w-12 h-12 rounded-full">
+            <div>
+              <div class="flex items-center gap-1">
+                <h4 class="font-bold">Rohit Sharma</h4>
+                <svg class="w-4 h-4 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z" />
+                </svg>
+              </div>
+              <p class="text-sm text-gray-400">@ImRo45</p>
+            </div>
+          </div>
+          <button class="bg-white text-black rounded-full px-4 py-1.5 font-bold hover:bg-gray-200 transition-colors">
+            Follow
+          </button>
+        </div>
+
+        <!-- User 3 -->
+        <div class="flex items-center justify-between mb-4 hover:bg-gray-800 p-2 rounded transition-colors">
+          <div class="flex items-center gap-3">
+            <img src="images/follow.1.jpg" alt="profile" class="w-12 h-12 rounded-full">
+            <div>
+              <div class="flex items-center gap-1">
+                <h4 class="font-bold">Peter Obi</h4>
+                <svg class="w-4 h-4 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z" />
+                </svg>
+              </div>
+              <p class="text-sm text-gray-400">@PeterObi</p>
+            </div>
+          </div>
+          <button class="bg-white text-black rounded-full px-4 py-1.5 font-bold hover:bg-gray-200 transition-colors">
+            Follow
+          </button>
+        </div>
+
+        <!-- Show More -->
+        <div class="hover:bg-gray-800 p-2 rounded cursor-pointer transition-colors">
+          <p class="text-blue-400">Show more</p>
+        </div>
+      </div>
+
+      <!-- Footer Section -->
+      <div class="Footer mx-4 mb-4">
+        <div class="flex flex-wrap gap-3 text-xs text-gray-400 mb-4">
+          <a href="#" class="hover:underline">Terms of Service</a>
+          <a href="#" class="hover:underline">Privacy Policy</a>
+          <a href="#" class="hover:underline">Cookie Policy</a>
+          <a href="#" class="hover:underline">Accessibility</a>
+          <a href="#" class="hover:underline">Ads Info</a>
+          <a href="#" class="hover:underline">More ···</a>
+          <span>© 2025 X Corp.</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+</body>
+
+</html>
